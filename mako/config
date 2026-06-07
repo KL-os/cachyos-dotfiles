@@ -1,0 +1,13 @@
+background-color=#1e1e2eee
+text-color=#cdd6f4
+border-color=#89b4fa
+border-radius=10
+border-size=1
+font=Noto Sans 11
+height=100
+width=320
+padding=12
+margin=10
+default-timeout=5000
+layer=overlay
+anchor=top-right
